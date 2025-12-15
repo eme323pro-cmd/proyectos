@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+
+#barraControles {
+    position: absolute;
+    top: 10px;
+    right: 200px;
+    display: flex;
+    gap: 10px; 
+    align-items: center;
+    
+}
+
+
+#contenedor {
+    display: flex; 
+    flex-wrap: wrap; 
+    width: 80%; 
+    margin: 60px auto 0 auto;
+}
+#contenedor > div {
+    width: 25%; 
+    box-sizing: border-box;
+    padding: 10px;
+    text-align: center;
+}
+#contenedor img {
+    max-width: 100%; 
+    height: auto;
+    cursor: pointer;
+}
+button {
+    width: 130px;
+    height: 40px; 
+}
+
+#busqueda {
+    padding: 5px;
+    font-size: 16px;
+}
+#btnBuscar {
+    padding: 5px 10px;
+    font-size: 16px;
+    background-color: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10%;
+}
+
+#año {
+    padding: 5px;
+    font-size: 16px;
+}
+
+/*Detalle de las peliculas*/
+#detalle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    color: black;
+}
+
+#detalle > div {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 80%;
+    text-align: center;
+    
+}
+
+#poster {
+    width: 80px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+#cerrarDetalle {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    background: crimson;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
